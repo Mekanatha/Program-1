@@ -1,28 +1,37 @@
-
-<!DOCTYPE html>
-<html>
+<?php
+ $Product_name = $_POST['Product_name'];
+ $Price = $_POST['Price'];
+ $Discount_percentage = $_POST['Discount_percentage'];
+ $Discount_amount = ($Price * $Discount_percentage) / 100;
+ $subtotal = $Price - $Discount_amount;
+?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <title>Product Discount Calculator</title>
-    <link rel="stylesheet" type="text/css" href="main.css">
+    <link rel="stylesheet" type="text/css" href="main.css" />
 </head>
 <body>
     <div id="content">
-        <h1>Product Discount Calculator</h1>
+        <h1>This page is under construction</h1>
 
         <label>Product Description:</label>
-        <span><?php echo $product_description; ?></span><br>
+        <span><?php echo $product_description; ?></span><br />
 
         <label>List Price:</label>
-        <span><?php echo $list_price_formatted; ?></span><br>
+        <span><?php echo $list_price_formatted; ?></span><br />
 
         <label>Standard Discount:</label>
-        <span><?php echo $discount_percent_formatted; ?></span><br>
+        <span><?php echo $discount_percent_formatted; ?></span><br />
 
         <label>Discount Amount:</label>
-        <span><?php echo $discount_formatted; ?></span><br>
+        <span><?php echo $discount_formatted; ?></span><br />
 
         <label>Discount Price:</label>
-        <span><?php echo $discount_price_formatted; ?></span><br>
+        <span><?php echo $discount_price_formatted; ?></span><br />
+
+        <p>&nbsp;</p>
     </div>
 </body>
 </html>
